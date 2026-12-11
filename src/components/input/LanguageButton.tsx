@@ -1,53 +1,21 @@
-import { Icon, Button, PopupTrigger, Popup } from 'react-basics';
-import classNames from 'classnames';
-import { languages } from '@/lib/lang';
-import { useLocale } from '@/components/hooks';
-import Icons from '@/components/icons';
-import styles from './LanguageButton.module.css';
+import { Button, Icon, MenuTrigger, Popover } from '@umami/react-zen';
+import { useMessages } from '@/components/hooks';
+import { Globe } from '@/components/icons';
+import { LanguageMenu } from '@/components/input/LanguageMenu';
 
 export function LanguageButton() {
-  const { locale, saveLocale, dir } = useLocale();
-  const items = Object.keys(languages).map(key => ({ ...languages[key], value: key }));
-
-  function handleSelect(value: string, close: () => void, e: MouseEvent) {
-    e.stopPropagation();
-    saveLocale(value);
-    close();
-  }
+  const { t, labels } = useMessages();
 
   return (
-    <PopupTrigger>
-      <Button variant="quiet">
+    <MenuTrigger>
+      <Button variant="quiet" aria-label={t(labels.language)}>
         <Icon>
-          <Icons.Globe />
+          <Globe />
         </Icon>
       </Button>
-      <Popup position="bottom" alignment={dir === 'rtl' ? 'start' : 'end'}>
-        {(close: () => void) => {
-          return (
-            <div className={styles.menu}>
-              {items.map(({ value, label }) => {
-                return (
-                  <div
-                    key={value}
-                    className={classNames(styles.item, { [styles.selected]: value === locale })}
-                    onClick={(e: any) => handleSelect(value, close, e)}
-                  >
-                    <span lang={value}>{label}</span>
-                    {value === locale && (
-                      <Icon className={styles.icon}>
-                        <Icons.Check />
-                      </Icon>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          );
-        }}
-      </Popup>
-    </PopupTrigger>
+      <Popover side="top" align="start">
+        <LanguageMenu />
+      </Popover>
+    </MenuTrigger>
   );
 }
-
-export default LanguageButton;

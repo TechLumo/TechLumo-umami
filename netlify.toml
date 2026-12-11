@@ -1,3 +1,7 @@
+# Umami v3 requires exactly this pnpm (package.json engines).
+[build.environment]
+  PNPM_VERSION = "12.3.4"
+
 [functions]
 included_files = ["node_modules/.geo/**"]
 

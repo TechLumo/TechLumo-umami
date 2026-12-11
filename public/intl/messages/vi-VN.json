@@ -1,1860 +1,686 @@
 {
-  "label.access-code": [
-    {
-      "type": 0,
-      "value": "Access code"
-    }
-  ],
-  "label.actions": [
-    {
-      "type": 0,
-      "value": "Hành động"
-    }
-  ],
-  "label.activity": [
-    {
-      "type": 0,
-      "value": "Activity log"
-    }
-  ],
-  "label.add": [
-    {
-      "type": 0,
-      "value": "Add"
-    }
-  ],
-  "label.add-description": [
-    {
-      "type": 0,
-      "value": "Add description"
-    }
-  ],
-  "label.add-member": [
-    {
-      "type": 0,
-      "value": "Add member"
-    }
-  ],
-  "label.add-step": [
-    {
-      "type": 0,
-      "value": "Add step"
-    }
-  ],
-  "label.add-website": [
-    {
-      "type": 0,
-      "value": "Thêm website"
-    }
-  ],
-  "label.admin": [
-    {
-      "type": 0,
-      "value": "Quản trị"
-    }
-  ],
-  "label.after": [
-    {
-      "type": 0,
-      "value": "After"
-    }
-  ],
-  "label.all": [
-    {
-      "type": 0,
-      "value": "Tất cả"
-    }
-  ],
-  "label.all-time": [
-    {
-      "type": 0,
-      "value": "Toàn thời gian"
-    }
-  ],
-  "label.analytics": [
-    {
-      "type": 0,
-      "value": "Analytics"
-    }
-  ],
-  "label.average": [
-    {
-      "type": 0,
-      "value": "Average"
-    }
-  ],
-  "label.back": [
-    {
-      "type": 0,
-      "value": "Quay về"
-    }
-  ],
-  "label.before": [
-    {
-      "type": 0,
-      "value": "Before"
-    }
-  ],
-  "label.bounce-rate": [
-    {
-      "type": 0,
-      "value": "Tỷ lệ thoát trang"
-    }
-  ],
-  "label.breakdown": [
-    {
-      "type": 0,
-      "value": "Breakdown"
-    }
-  ],
-  "label.browser": [
-    {
-      "type": 0,
-      "value": "Browser"
-    }
-  ],
-  "label.browsers": [
-    {
-      "type": 0,
-      "value": "Trình duyệt"
-    }
-  ],
-  "label.cancel": [
-    {
-      "type": 0,
-      "value": "Huỷ bỏ"
-    }
-  ],
-  "label.change-password": [
-    {
-      "type": 0,
-      "value": "Đổi mật khẩu"
-    }
-  ],
-  "label.cities": [
-    {
-      "type": 0,
-      "value": "Cities"
-    }
-  ],
-  "label.city": [
-    {
-      "type": 0,
-      "value": "City"
-    }
-  ],
-  "label.clear-all": [
-    {
-      "type": 0,
-      "value": "Clear all"
-    }
-  ],
-  "label.compare": [
-    {
-      "type": 0,
-      "value": "Compare"
-    }
-  ],
-  "label.confirm": [
-    {
-      "type": 0,
-      "value": "Confirm"
-    }
-  ],
-  "label.confirm-password": [
-    {
-      "type": 0,
-      "value": "Xác nhận mật khẩu"
-    }
-  ],
-  "label.contains": [
-    {
-      "type": 0,
-      "value": "Contains"
-    }
-  ],
-  "label.continue": [
-    {
-      "type": 0,
-      "value": "Continue"
-    }
-  ],
-  "label.count": [
-    {
-      "type": 0,
-      "value": "Count"
-    }
-  ],
-  "label.countries": [
-    {
-      "type": 0,
-      "value": "Quốc gia"
-    }
-  ],
-  "label.country": [
-    {
-      "type": 0,
-      "value": "Country"
-    }
-  ],
-  "label.create": [
-    {
-      "type": 0,
-      "value": "Create"
-    }
-  ],
-  "label.create-report": [
-    {
-      "type": 0,
-      "value": "Create report"
-    }
-  ],
-  "label.create-team": [
-    {
-      "type": 0,
-      "value": "Create team"
-    }
-  ],
-  "label.create-user": [
-    {
-      "type": 0,
-      "value": "Create user"
-    }
-  ],
-  "label.created": [
-    {
-      "type": 0,
-      "value": "Created"
-    }
-  ],
-  "label.created-by": [
-    {
-      "type": 0,
-      "value": "Created By"
-    }
-  ],
-  "label.current": [
-    {
-      "type": 0,
-      "value": "Current"
-    }
-  ],
-  "label.current-password": [
-    {
-      "type": 0,
-      "value": "Mật khẩu hiện tại"
-    }
-  ],
-  "label.custom-range": [
-    {
-      "type": 0,
-      "value": "Phạm vi ngày tuỳ chọn"
-    }
-  ],
-  "label.dashboard": [
-    {
-      "type": 0,
-      "value": "Bảng điều khiển"
-    }
-  ],
-  "label.data": [
-    {
-      "type": 0,
-      "value": "Data"
-    }
-  ],
-  "label.date": [
-    {
-      "type": 0,
-      "value": "Date"
-    }
-  ],
-  "label.date-range": [
-    {
-      "type": 0,
-      "value": "Phạm vi ngày"
-    }
-  ],
-  "label.day": [
-    {
-      "type": 0,
-      "value": "Day"
-    }
-  ],
-  "label.default-date-range": [
-    {
-      "type": 0,
-      "value": "Khoảng thời gian mặc định"
-    }
-  ],
-  "label.delete": [
-    {
-      "type": 0,
-      "value": "Xoá"
-    }
-  ],
-  "label.delete-report": [
-    {
-      "type": 0,
-      "value": "Delete report"
-    }
-  ],
-  "label.delete-team": [
-    {
-      "type": 0,
-      "value": "Delete team"
-    }
-  ],
-  "label.delete-user": [
-    {
-      "type": 0,
-      "value": "Delete user"
-    }
-  ],
-  "label.delete-website": [
-    {
-      "type": 0,
-      "value": "Xóa website"
-    }
-  ],
-  "label.description": [
-    {
-      "type": 0,
-      "value": "Description"
-    }
-  ],
-  "label.desktop": [
-    {
-      "type": 0,
-      "value": "Máy bàn"
-    }
-  ],
-  "label.details": [
-    {
-      "type": 0,
-      "value": "Details"
-    }
-  ],
-  "label.device": [
-    {
-      "type": 0,
-      "value": "Device"
-    }
-  ],
-  "label.devices": [
-    {
-      "type": 0,
-      "value": "Thiết bị"
-    }
-  ],
-  "label.dismiss": [
-    {
-      "type": 0,
-      "value": "Loại trừ"
-    }
-  ],
-  "label.does-not-contain": [
-    {
-      "type": 0,
-      "value": "Does not contain"
-    }
-  ],
-  "label.domain": [
-    {
-      "type": 0,
-      "value": "Tên miền"
-    }
-  ],
-  "label.dropoff": [
-    {
-      "type": 0,
-      "value": "Dropoff"
-    }
-  ],
-  "label.edit": [
-    {
-      "type": 0,
-      "value": "Chỉnh sửa"
-    }
-  ],
-  "label.edit-dashboard": [
-    {
-      "type": 0,
-      "value": "Edit dashboard"
-    }
-  ],
-  "label.edit-member": [
-    {
-      "type": 0,
-      "value": "Edit member"
-    }
-  ],
-  "label.enable-share-url": [
-    {
-      "type": 0,
-      "value": "Bật khả năng chia sẻ URL"
-    }
-  ],
-  "label.end-step": [
-    {
-      "type": 0,
-      "value": "End Step"
-    }
-  ],
-  "label.entry": [
-    {
-      "type": 0,
-      "value": "Entry URL"
-    }
-  ],
-  "label.event": [
-    {
-      "type": 0,
-      "value": "Event"
-    }
-  ],
-  "label.event-data": [
-    {
-      "type": 0,
-      "value": "Event data"
-    }
-  ],
-  "label.events": [
-    {
-      "type": 0,
-      "value": "Sự kiện"
-    }
-  ],
-  "label.exit": [
-    {
-      "type": 0,
-      "value": "Exit URL"
-    }
-  ],
-  "label.false": [
-    {
-      "type": 0,
-      "value": "False"
-    }
-  ],
-  "label.field": [
-    {
-      "type": 0,
-      "value": "Field"
-    }
-  ],
-  "label.fields": [
-    {
-      "type": 0,
-      "value": "Fields"
-    }
-  ],
-  "label.filter": [
-    {
-      "type": 0,
-      "value": "Filter"
-    }
-  ],
-  "label.filter-combined": [
-    {
-      "type": 0,
-      "value": "Kết hợp"
-    }
-  ],
-  "label.filter-raw": [
-    {
-      "type": 0,
-      "value": "Gốc"
-    }
-  ],
-  "label.filters": [
-    {
-      "type": 0,
-      "value": "Filters"
-    }
-  ],
-  "label.first-seen": [
-    {
-      "type": 0,
-      "value": "First seen"
-    }
-  ],
-  "label.funnel": [
-    {
-      "type": 0,
-      "value": "Funnel"
-    }
-  ],
-  "label.funnel-description": [
-    {
-      "type": 0,
-      "value": "Understand the conversion and drop-off rate of users."
-    }
-  ],
-  "label.goal": [
-    {
-      "type": 0,
-      "value": "Goal"
-    }
-  ],
-  "label.goals": [
-    {
-      "type": 0,
-      "value": "Goals"
-    }
-  ],
-  "label.goals-description": [
-    {
-      "type": 0,
-      "value": "Track your goals for pageviews and events."
-    }
-  ],
-  "label.greater-than": [
-    {
-      "type": 0,
-      "value": "Greater than"
-    }
-  ],
-  "label.greater-than-equals": [
-    {
-      "type": 0,
-      "value": "Greater than or equals"
-    }
-  ],
-  "label.host": [
-    {
-      "type": 0,
-      "value": "Host"
-    }
-  ],
-  "label.hosts": [
-    {
-      "type": 0,
-      "value": "Hosts"
-    }
-  ],
-  "label.insights": [
-    {
-      "type": 0,
-      "value": "Insights"
-    }
-  ],
-  "label.insights-description": [
-    {
-      "type": 0,
-      "value": "Dive deeper into your data by using segments and filters."
-    }
-  ],
-  "label.is": [
-    {
-      "type": 0,
-      "value": "Is"
-    }
-  ],
-  "label.is-not": [
-    {
-      "type": 0,
-      "value": "Is not"
-    }
-  ],
-  "label.is-not-set": [
-    {
-      "type": 0,
-      "value": "Is not set"
-    }
-  ],
-  "label.is-set": [
-    {
-      "type": 0,
-      "value": "Is set"
-    }
-  ],
-  "label.join": [
-    {
-      "type": 0,
-      "value": "Join"
-    }
-  ],
-  "label.join-team": [
-    {
-      "type": 0,
-      "value": "Join team"
-    }
-  ],
-  "label.journey": [
-    {
-      "type": 0,
-      "value": "Journey"
-    }
-  ],
-  "label.journey-description": [
-    {
-      "type": 0,
-      "value": "Understand how users navigate through your website."
-    }
-  ],
-  "label.language": [
-    {
-      "type": 0,
-      "value": "Language"
-    }
-  ],
-  "label.languages": [
-    {
-      "type": 0,
-      "value": "Ngôn ngữ"
-    }
-  ],
-  "label.laptop": [
-    {
-      "type": 0,
-      "value": "Laptop"
-    }
-  ],
-  "label.last-days": [
-    {
-      "type": 1,
-      "value": "x"
-    },
-    {
-      "type": 0,
-      "value": " ngày gần nhất"
-    }
-  ],
-  "label.last-hours": [
-    {
-      "type": 1,
-      "value": "x"
-    },
-    {
-      "type": 0,
-      "value": " giờ gần nhất"
-    }
-  ],
-  "label.last-months": [
-    {
-      "type": 0,
-      "value": "Last "
-    },
-    {
-      "type": 1,
-      "value": "x"
-    },
-    {
-      "type": 0,
-      "value": " months"
-    }
-  ],
-  "label.last-seen": [
-    {
-      "type": 0,
-      "value": "Last seen"
-    }
-  ],
-  "label.leave": [
-    {
-      "type": 0,
-      "value": "Leave"
-    }
-  ],
-  "label.leave-team": [
-    {
-      "type": 0,
-      "value": "Leave team"
-    }
-  ],
-  "label.less-than": [
-    {
-      "type": 0,
-      "value": "Less than"
-    }
-  ],
-  "label.less-than-equals": [
-    {
-      "type": 0,
-      "value": "Less than or equals"
-    }
-  ],
-  "label.login": [
-    {
-      "type": 0,
-      "value": "Đăng nhập"
-    }
-  ],
-  "label.logout": [
-    {
-      "type": 0,
-      "value": "Đăng xuất"
-    }
-  ],
-  "label.manage": [
-    {
-      "type": 0,
-      "value": "Manage"
-    }
-  ],
-  "label.manager": [
-    {
-      "type": 0,
-      "value": "Manager"
-    }
-  ],
-  "label.max": [
-    {
-      "type": 0,
-      "value": "Max"
-    }
-  ],
-  "label.member": [
-    {
-      "type": 0,
-      "value": "Member"
-    }
-  ],
-  "label.members": [
-    {
-      "type": 0,
-      "value": "Members"
-    }
-  ],
-  "label.min": [
-    {
-      "type": 0,
-      "value": "Min"
-    }
-  ],
-  "label.mobile": [
-    {
-      "type": 0,
-      "value": "Di động"
-    }
-  ],
-  "label.more": [
-    {
-      "type": 0,
-      "value": "Thêm"
-    }
-  ],
-  "label.my-account": [
-    {
-      "type": 0,
-      "value": "My account"
-    }
-  ],
-  "label.my-websites": [
-    {
-      "type": 0,
-      "value": "My websites"
-    }
-  ],
-  "label.name": [
-    {
-      "type": 0,
-      "value": "Tên"
-    }
-  ],
-  "label.new-password": [
-    {
-      "type": 0,
-      "value": "Mật khẩu mới"
-    }
-  ],
-  "label.none": [
-    {
-      "type": 0,
-      "value": "None"
-    }
-  ],
-  "label.number-of-records": [
-    {
-      "type": 1,
-      "value": "x"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "offset": 0,
-      "options": {
-        "one": {
-          "value": [
-            {
-              "type": 0,
-              "value": "record"
-            }
-          ]
-        },
-        "other": {
-          "value": [
-            {
-              "type": 0,
-              "value": "records"
-            }
-          ]
-        }
-      },
-      "pluralType": "cardinal",
-      "type": 6,
-      "value": "x"
-    }
-  ],
-  "label.ok": [
-    {
-      "type": 0,
-      "value": "OK"
-    }
-  ],
-  "label.os": [
-    {
-      "type": 0,
-      "value": "OS"
-    }
-  ],
-  "label.overview": [
-    {
-      "type": 0,
-      "value": "Overview"
-    }
-  ],
-  "label.owner": [
-    {
-      "type": 0,
-      "value": "Chủ sở hữu"
-    }
-  ],
-  "label.page-of": [
-    {
-      "type": 0,
-      "value": "Page "
-    },
-    {
-      "type": 1,
-      "value": "current"
-    },
-    {
-      "type": 0,
-      "value": " of "
-    },
-    {
-      "type": 1,
-      "value": "total"
-    }
-  ],
-  "label.page-views": [
-    {
-      "type": 0,
-      "value": "Lượt xem"
-    }
-  ],
-  "label.pageTitle": [
-    {
-      "type": 0,
-      "value": "Page title"
-    }
-  ],
-  "label.pages": [
-    {
-      "type": 0,
-      "value": "Trang"
-    }
-  ],
-  "label.password": [
-    {
-      "type": 0,
-      "value": "Mật khẩu"
-    }
-  ],
-  "label.path": [
-    {
-      "type": 0,
-      "value": "Path"
-    }
-  ],
-  "label.paths": [
-    {
-      "type": 0,
-      "value": "Paths"
-    }
-  ],
-  "label.powered-by": [
-    {
-      "type": 0,
-      "value": "Bản quyền thuộc về "
-    },
-    {
-      "type": 1,
-      "value": "name"
-    }
-  ],
-  "label.previous": [
-    {
-      "type": 0,
-      "value": "Previous"
-    }
-  ],
-  "label.previous-period": [
-    {
-      "type": 0,
-      "value": "Previous period"
-    }
-  ],
-  "label.previous-year": [
-    {
-      "type": 0,
-      "value": "Previous year"
-    }
-  ],
-  "label.profile": [
-    {
-      "type": 0,
-      "value": "Hồ sơ"
-    }
-  ],
-  "label.properties": [
-    {
-      "type": 0,
-      "value": "Properties"
-    }
-  ],
-  "label.property": [
-    {
-      "type": 0,
-      "value": "Property"
-    }
-  ],
-  "label.queries": [
-    {
-      "type": 0,
-      "value": "Queries"
-    }
-  ],
-  "label.query": [
-    {
-      "type": 0,
-      "value": "Query"
-    }
-  ],
-  "label.query-parameters": [
-    {
-      "type": 0,
-      "value": "Query parameters"
-    }
-  ],
-  "label.realtime": [
-    {
-      "type": 0,
-      "value": "Thời gian thực"
-    }
-  ],
-  "label.referrer": [
-    {
-      "type": 0,
-      "value": "Referrer"
-    }
-  ],
-  "label.referrers": [
-    {
-      "type": 0,
-      "value": "Liên kết giới thiệu"
-    }
-  ],
-  "label.refresh": [
-    {
-      "type": 0,
-      "value": "Làm mới"
-    }
-  ],
-  "label.regenerate": [
-    {
-      "type": 0,
-      "value": "Regenerate"
-    }
-  ],
-  "label.region": [
-    {
-      "type": 0,
-      "value": "Region"
-    }
-  ],
-  "label.regions": [
-    {
-      "type": 0,
-      "value": "Regions"
-    }
-  ],
-  "label.remove": [
-    {
-      "type": 0,
-      "value": "Remove"
-    }
-  ],
-  "label.remove-member": [
-    {
-      "type": 0,
-      "value": "Remove member"
-    }
-  ],
-  "label.reports": [
-    {
-      "type": 0,
-      "value": "Reports"
-    }
-  ],
-  "label.required": [
-    {
-      "type": 0,
-      "value": "Yêu cầu"
-    }
-  ],
-  "label.reset": [
-    {
-      "type": 0,
-      "value": "Tái thiết lập"
-    }
-  ],
-  "label.reset-website": [
-    {
-      "type": 0,
-      "value": "Tái thiết lập thống kê"
-    }
-  ],
-  "label.retention": [
-    {
-      "type": 0,
-      "value": "Retention"
-    }
-  ],
-  "label.retention-description": [
-    {
-      "type": 0,
-      "value": "Measure your website stickiness by tracking how often users return."
-    }
-  ],
-  "label.revenue": [
-    {
-      "type": 0,
-      "value": "Revenue"
-    }
-  ],
-  "label.revenue-description": [
-    {
-      "type": 0,
-      "value": "Look into your revenue across time."
-    }
-  ],
-  "label.revenue-property": [
-    {
-      "type": 0,
-      "value": "Revenue Property"
-    }
-  ],
-  "label.role": [
-    {
-      "type": 0,
-      "value": "Role"
-    }
-  ],
-  "label.run-query": [
-    {
-      "type": 0,
-      "value": "Run query"
-    }
-  ],
-  "label.save": [
-    {
-      "type": 0,
-      "value": "Lưu"
-    }
-  ],
-  "label.screens": [
-    {
-      "type": 0,
-      "value": "Screens"
-    }
-  ],
-  "label.search": [
-    {
-      "type": 0,
-      "value": "Search"
-    }
-  ],
-  "label.select": [
-    {
-      "type": 0,
-      "value": "Select"
-    }
-  ],
-  "label.select-date": [
-    {
-      "type": 0,
-      "value": "Select date"
-    }
-  ],
-  "label.select-role": [
-    {
-      "type": 0,
-      "value": "Select role"
-    }
-  ],
-  "label.select-website": [
-    {
-      "type": 0,
-      "value": "Select website"
-    }
-  ],
-  "label.session": [
-    {
-      "type": 0,
-      "value": "Session"
-    }
-  ],
-  "label.sessions": [
-    {
-      "type": 0,
-      "value": "Sessions"
-    }
-  ],
-  "label.settings": [
-    {
-      "type": 0,
-      "value": "Cài đặt"
-    }
-  ],
-  "label.share-url": [
-    {
-      "type": 0,
-      "value": "Chia sẻ URL"
-    }
-  ],
-  "label.single-day": [
-    {
-      "type": 0,
-      "value": "Trong ngày"
-    }
-  ],
-  "label.start-step": [
-    {
-      "type": 0,
-      "value": "Start Step"
-    }
-  ],
-  "label.steps": [
-    {
-      "type": 0,
-      "value": "Steps"
-    }
-  ],
-  "label.sum": [
-    {
-      "type": 0,
-      "value": "Sum"
-    }
-  ],
-  "label.tablet": [
-    {
-      "type": 0,
-      "value": "Máy tính bảng"
-    }
-  ],
-  "label.team": [
-    {
-      "type": 0,
-      "value": "Team"
-    }
-  ],
-  "label.team-id": [
-    {
-      "type": 0,
-      "value": "Team ID"
-    }
-  ],
-  "label.team-manager": [
-    {
-      "type": 0,
-      "value": "Team manager"
-    }
-  ],
-  "label.team-member": [
-    {
-      "type": 0,
-      "value": "Team member"
-    }
-  ],
-  "label.team-name": [
-    {
-      "type": 0,
-      "value": "Team name"
-    }
-  ],
-  "label.team-owner": [
-    {
-      "type": 0,
-      "value": "Team owner"
-    }
-  ],
-  "label.team-view-only": [
-    {
-      "type": 0,
-      "value": "Team view only"
-    }
-  ],
-  "label.team-websites": [
-    {
-      "type": 0,
-      "value": "Team websites"
-    }
-  ],
-  "label.teams": [
-    {
-      "type": 0,
-      "value": "Teams"
-    }
-  ],
-  "label.theme": [
-    {
-      "type": 0,
-      "value": "Giao diện"
-    }
-  ],
-  "label.this-month": [
-    {
-      "type": 0,
-      "value": "Tháng này"
-    }
-  ],
-  "label.this-week": [
-    {
-      "type": 0,
-      "value": "Tuần này"
-    }
-  ],
-  "label.this-year": [
-    {
-      "type": 0,
-      "value": "Năm nay"
-    }
-  ],
-  "label.timezone": [
-    {
-      "type": 0,
-      "value": "Múi giờ"
-    }
-  ],
-  "label.title": [
-    {
-      "type": 0,
-      "value": "Title"
-    }
-  ],
-  "label.today": [
-    {
-      "type": 0,
-      "value": "Hôm nay"
-    }
-  ],
-  "label.toggle-charts": [
-    {
-      "type": 0,
-      "value": "Bật/tắt biểu đồ"
-    }
-  ],
-  "label.total": [
-    {
-      "type": 0,
-      "value": "Total"
-    }
-  ],
-  "label.total-records": [
-    {
-      "type": 0,
-      "value": "Total records"
-    }
-  ],
-  "label.tracking-code": [
-    {
-      "type": 0,
-      "value": "Mã theo dõi"
-    }
-  ],
-  "label.transactions": [
-    {
-      "type": 0,
-      "value": "Transactions"
-    }
-  ],
-  "label.transfer": [
-    {
-      "type": 0,
-      "value": "Transfer"
-    }
-  ],
-  "label.transfer-website": [
-    {
-      "type": 0,
-      "value": "Transfer website"
-    }
-  ],
-  "label.true": [
-    {
-      "type": 0,
-      "value": "True"
-    }
-  ],
-  "label.type": [
-    {
-      "type": 0,
-      "value": "Type"
-    }
-  ],
-  "label.unique": [
-    {
-      "type": 0,
-      "value": "Unique"
-    }
-  ],
-  "label.unique-visitors": [
-    {
-      "type": 0,
-      "value": "Khách truy cập một lần"
-    }
-  ],
-  "label.uniqueCustomers": [
-    {
-      "type": 0,
-      "value": "Unique Customers"
-    }
-  ],
-  "label.unknown": [
-    {
-      "type": 0,
-      "value": "Không rõ"
-    }
-  ],
-  "label.untitled": [
-    {
-      "type": 0,
-      "value": "Untitled"
-    }
-  ],
-  "label.update": [
-    {
-      "type": 0,
-      "value": "Update"
-    }
-  ],
-  "label.url": [
-    {
-      "type": 0,
-      "value": "URL"
-    }
-  ],
-  "label.urls": [
-    {
-      "type": 0,
-      "value": "URLs"
-    }
-  ],
-  "label.user": [
-    {
-      "type": 0,
-      "value": "User"
-    }
-  ],
-  "label.user-property": [
-    {
-      "type": 0,
-      "value": "User Property"
-    }
-  ],
-  "label.username": [
-    {
-      "type": 0,
-      "value": "Tên đăng nhập"
-    }
-  ],
-  "label.users": [
-    {
-      "type": 0,
-      "value": "Users"
-    }
-  ],
-  "label.utm": [
-    {
-      "type": 0,
-      "value": "UTM"
-    }
-  ],
-  "label.utm-description": [
-    {
-      "type": 0,
-      "value": "Track your campaigns through UTM parameters."
-    }
-  ],
-  "label.value": [
-    {
-      "type": 0,
-      "value": "Value"
-    }
-  ],
-  "label.view": [
-    {
-      "type": 0,
-      "value": "View"
-    }
-  ],
-  "label.view-details": [
-    {
-      "type": 0,
-      "value": "Xem chi tiết"
-    }
-  ],
-  "label.view-only": [
-    {
-      "type": 0,
-      "value": "View only"
-    }
-  ],
-  "label.views": [
-    {
-      "type": 0,
-      "value": "Xem"
-    }
-  ],
-  "label.views-per-visit": [
-    {
-      "type": 0,
-      "value": "Views per visit"
-    }
-  ],
-  "label.visit-duration": [
-    {
-      "type": 0,
-      "value": "Thời gian truy cập trung bình"
-    }
-  ],
-  "label.visitors": [
-    {
-      "type": 0,
-      "value": "Khách"
-    }
-  ],
-  "label.visits": [
-    {
-      "type": 0,
-      "value": "Visits"
-    }
-  ],
-  "label.website": [
-    {
-      "type": 0,
-      "value": "Website"
-    }
-  ],
-  "label.website-id": [
-    {
-      "type": 0,
-      "value": "Website ID"
-    }
-  ],
-  "label.websites": [
-    {
-      "type": 0,
-      "value": "Websites"
-    }
-  ],
-  "label.window": [
-    {
-      "type": 0,
-      "value": "Window"
-    }
-  ],
-  "label.yesterday": [
-    {
-      "type": 0,
-      "value": "Yesterday"
-    }
-  ],
-  "message.action-confirmation": [
-    {
-      "type": 0,
-      "value": "Type "
-    },
-    {
-      "type": 1,
-      "value": "confirmation"
-    },
-    {
-      "type": 0,
-      "value": " in the box below to confirm."
-    }
-  ],
-  "message.active-users": [
-    {
-      "type": 1,
-      "value": "x"
-    },
-    {
-      "type": 0,
-      "value": " hiện tại "
-    },
-    {
-      "offset": 0,
-      "options": {
-        "one": {
-          "value": [
-            {
-              "type": 0,
-              "value": "một"
-            }
-          ]
-        },
-        "other": {
-          "value": [
-            {
-              "type": 0,
-              "value": "trên"
-            }
-          ]
-        }
-      },
-      "pluralType": "cardinal",
-      "type": 6,
-      "value": "x"
-    }
-  ],
-  "message.collected-data": [
-    {
-      "type": 0,
-      "value": "Collected data"
-    }
-  ],
-  "message.confirm-delete": [
-    {
-      "type": 0,
-      "value": "Bạn có chắc chắn muốn xoá "
-    },
-    {
-      "type": 1,
-      "value": "target"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
-  "message.confirm-leave": [
-    {
-      "type": 0,
-      "value": "Are you sure you want to leave "
-    },
-    {
-      "type": 1,
-      "value": "target"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
-  "message.confirm-remove": [
-    {
-      "type": 0,
-      "value": "Are you sure you want to remove "
-    },
-    {
-      "type": 1,
-      "value": "target"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
-  "message.confirm-reset": [
-    {
-      "type": 0,
-      "value": "Bạn có chắc chắn muốn tái thiết lập thống kê "
-    },
-    {
-      "type": 1,
-      "value": "target"
-    },
-    {
-      "type": 0,
-      "value": "?"
-    }
-  ],
-  "message.delete-team-warning": [
-    {
-      "type": 0,
-      "value": "Deleting a team will also delete all team websites."
-    }
-  ],
-  "message.delete-website-warning": [
-    {
-      "type": 0,
-      "value": "Tất cả các dữ liệu liên quan cũng sẽ bị xoá."
-    }
-  ],
-  "message.error": [
-    {
-      "type": 0,
-      "value": "Đã xảy ra lỗi."
-    }
-  ],
-  "message.event-log": [
-    {
-      "type": 1,
-      "value": "event"
-    },
-    {
-      "type": 0,
-      "value": " on "
-    },
-    {
-      "type": 1,
-      "value": "url"
-    }
-  ],
-  "message.go-to-settings": [
-    {
-      "type": 0,
-      "value": "Chuyển tới cài đặt"
-    }
-  ],
-  "message.incorrect-username-password": [
-    {
-      "type": 0,
-      "value": "Sai tên đăng nhập/mật khẩu."
-    }
-  ],
-  "message.invalid-domain": [
-    {
-      "type": 0,
-      "value": "Tên miền không hợp lệ"
-    }
-  ],
-  "message.min-password-length": [
-    {
-      "type": 0,
-      "value": "Minimum length of "
-    },
-    {
-      "type": 1,
-      "value": "n"
-    },
-    {
-      "type": 0,
-      "value": " characters"
-    }
-  ],
-  "message.new-version-available": [
-    {
-      "type": 0,
-      "value": "A new version of Umami "
-    },
-    {
-      "type": 1,
-      "value": "version"
-    },
-    {
-      "type": 0,
-      "value": " is available!"
-    }
-  ],
-  "message.no-data-available": [
-    {
-      "type": 0,
-      "value": "Không có dữ liệu."
-    }
-  ],
-  "message.no-event-data": [
-    {
-      "type": 0,
-      "value": "No event data is available."
-    }
-  ],
-  "message.no-match-password": [
-    {
-      "type": 0,
-      "value": "Mật khẩu không đồng nhất"
-    }
-  ],
-  "message.no-results-found": [
-    {
-      "type": 0,
-      "value": "No results were found."
-    }
-  ],
-  "message.no-team-websites": [
-    {
-      "type": 0,
-      "value": "This team does not have any websites."
-    }
-  ],
-  "message.no-teams": [
-    {
-      "type": 0,
-      "value": "You have not created any teams."
-    }
-  ],
-  "message.no-users": [
-    {
-      "type": 0,
-      "value": "There are no users."
-    }
-  ],
-  "message.no-websites-configured": [
-    {
-      "type": 0,
-      "value": "Bạn chưa có bất cứ website nào."
-    }
-  ],
-  "message.page-not-found": [
-    {
-      "type": 0,
-      "value": "Trang không tìm thấy."
-    }
-  ],
-  "message.reset-website": [
-    {
-      "type": 0,
-      "value": "To reset this website, type "
-    },
-    {
-      "type": 1,
-      "value": "confirmation"
-    },
-    {
-      "type": 0,
-      "value": " in the box below to confirm."
-    }
-  ],
-  "message.reset-website-warning": [
-    {
-      "type": 0,
-      "value": "Tất cả số liệu thống kê của website này sẽ bị xoá, nhưng mã theo dõi sẽ vẫn giữ nguyên."
-    }
-  ],
-  "message.saved": [
-    {
-      "type": 0,
-      "value": "Đã lưu thành công."
-    }
-  ],
-  "message.share-url": [
-    {
-      "type": 0,
-      "value": "Đây là đường dẫn URL cho "
-    },
-    {
-      "type": 1,
-      "value": "target"
-    },
-    {
-      "type": 0,
-      "value": "."
-    }
-  ],
-  "message.team-already-member": [
-    {
-      "type": 0,
-      "value": "You are already a member of the team."
-    }
-  ],
-  "message.team-not-found": [
-    {
-      "type": 0,
-      "value": "Team not found."
-    }
-  ],
-  "message.team-websites-info": [
-    {
-      "type": 0,
-      "value": "Websites can be viewed by anyone on the team."
-    }
-  ],
-  "message.tracking-code": [
-    {
-      "type": 0,
-      "value": "Mã theo dõi"
-    }
-  ],
-  "message.transfer-team-website-to-user": [
-    {
-      "type": 0,
-      "value": "Transfer this website to your account?"
-    }
-  ],
-  "message.transfer-user-website-to-team": [
-    {
-      "type": 0,
-      "value": "Select the team to transfer this website to."
-    }
-  ],
-  "message.transfer-website": [
-    {
-      "type": 0,
-      "value": "Transfer website ownership to your account or another team."
-    }
-  ],
-  "message.triggered-event": [
-    {
-      "type": 0,
-      "value": "Triggered event"
-    }
-  ],
-  "message.user-deleted": [
-    {
-      "type": 0,
-      "value": "User deleted."
-    }
-  ],
-  "message.viewed-page": [
-    {
-      "type": 0,
-      "value": "Viewed page"
-    }
-  ],
-  "message.visitor-log": [
-    {
-      "type": 0,
-      "value": "Khách từ "
-    },
-    {
-      "type": 1,
-      "value": "country"
-    },
-    {
-      "type": 0,
-      "value": " đang dùng "
-    },
-    {
-      "type": 1,
-      "value": "browser"
-    },
-    {
-      "type": 0,
-      "value": " trên "
-    },
-    {
-      "type": 1,
-      "value": "os"
-    },
-    {
-      "type": 0,
-      "value": " "
-    },
-    {
-      "type": 1,
-      "value": "device"
-    }
-  ],
-  "message.visitors-dropped-off": [
-    {
-      "type": 0,
-      "value": "Visitors dropped off"
-    }
-  ]
+  "label": {
+    "12-hour": "12 giờ",
+    "24-hour": "24 giờ",
+    "access-code": "Mã truy cập",
+    "account": "Tài khoản",
+    "action": "Hành động",
+    "actions": "Hành động",
+    "activity": "Nhật ký hoạt động",
+    "add": "Thêm",
+    "add-board": "Thêm bảng",
+    "add-description": "Thêm mô tả",
+    "add-link": "Thêm liên kết",
+    "add-member": "Thêm thành viên",
+    "add-pixel": "Thêm pixel",
+    "add-step": "Thêm bước",
+    "add-website": "Thêm website",
+    "admin": "Quản trị",
+    "affiliate": "Liên kết",
+    "after": "Sau đó",
+    "all": "Tất cả",
+    "all-time": "Toàn thời gian",
+    "analysis": "Phân tích",
+    "analytics": "Phân tích",
+    "application": "Ứng dụng",
+    "apply": "Áp dụng",
+    "attribution": "Phân bổ",
+    "attribution-description": "Xem cách người dùng tương tác với marketing của bạn và điều gì thúc đẩy chuyển đổi.",
+    "audience": "Đối tượng",
+    "average": "Trung bình",
+    "back": "Quay lại",
+    "before": "Trước đó",
+    "behavior": "Hành vi",
+    "block-selector": "Bộ chọn khối",
+    "boards": "Các bảng",
+    "board-type": "Loại bảng",
+    "biggest-dropoff": "Tỷ lệ rời bỏ lớn nhất",
+    "bounce-rate": "Tỷ lệ thoát trang",
+    "breakdown": "Phân tích chi tiết",
+    "browser": "Trình duyệt",
+    "browsers": "Các trình duyệt",
+    "campaign": "Chiến dịch",
+    "campaigns": "Các chiến dịch",
+    "cancel": "Hủy bỏ",
+    "close": "Đóng",
+    "change-password": "Đổi mật khẩu",
+    "channel": "Kênh",
+    "channels": "Các kênh",
+    "chart": "Biểu đồ",
+    "cities": "Các thành phố",
+    "city": "Thành phố",
+    "clear-all": "Xóa tất cả",
+    "cls": "CLS",
+    "cohort": "Nhóm thuần tập",
+    "cohorts": "Nhóm thuần tập",
+    "compare": "So sánh",
+    "compare-dates": "So sánh ngày",
+    "confirm": "Xác nhận",
+    "confirm-password": "Xác nhận mật khẩu",
+    "contains": "Chứa",
+    "regex-match": "Khớp với biểu thức chính quy",
+    "regex-not-match": "Không khớp với biểu thức chính quy",
+    "content": "Nội dung",
+    "continue": "Tiếp tục",
+    "conversion": "Chuyển đổi",
+    "conversion-over-time": "Chuyển đổi theo thời gian",
+    "conversion-rate": "Tỷ lệ chuyển đổi",
+    "conversion-step": "Bước chuyển đổi",
+    "count": "Số lượng",
+    "countries": "Các quốc gia",
+    "country": "Quốc gia",
+    "create": "Tạo",
+    "create-report": "Tạo báo cáo",
+    "create-team": "Tạo nhóm",
+    "create-user": "Tạo người dùng",
+    "created": "Đã tạo",
+    "created-by": "Được tạo bởi",
+    "criteria": "Tiêu chí",
+    "cumulative": "tích lũy",
+    "currency": "Tiền tệ",
+    "current": "Hiện tại",
+    "current-password": "Mật khẩu hiện tại",
+    "custom-range": "Phạm vi tùy chỉnh",
+    "dashboard": "Bảng điều khiển",
+    "data": "Dữ liệu",
+    "date": "Ngày",
+    "date-range": "Phạm vi ngày",
+    "day": "Ngày",
+    "default-date-range": "Khoảng thời gian mặc định",
+    "delete": "Xóa",
+    "delete-report": "Xóa báo cáo",
+    "delete-team": "Xóa nhóm",
+    "delete-user": "Xóa người dùng",
+    "delete-website": "Xóa website",
+    "description": "Mô tả",
+    "desktop": "Máy tính để bàn",
+    "destination-url": "URL đích",
+    "details": "Chi tiết",
+    "device": "Thiết bị",
+    "devices": "Các thiết bị",
+    "direct": "Trực tiếp",
+    "dismiss": "Bỏ qua",
+    "distinct-id": "ID riêng biệt",
+    "documentation": "Tài liệu",
+    "does-not-contain": "Không chứa",
+    "does-not-include": "Không bao gồm",
+    "doest-not-exist": "Không tồn tại",
+    "domain": "Tên miền",
+    "download": "Tải xuống",
+    "dropoff": "Tỷ lệ bỏ qua",
+    "duration": "Thời lượng",
+    "min-duration-seconds": "Thời lượng tối thiểu (giây)",
+    "edit": "Chỉnh sửa",
+    "design": "Thiết kế",
+    "edit-member": "Chỉnh sửa thành viên",
+    "email": "Email",
+    "embedded-device": "Thiết bị nhúng",
+    "enable-share-url": "Bật chia sẻ URL",
+    "end-step": "Bước kết thúc",
+    "entry": "URL truy cập",
+    "environment": "Môi trường",
+    "event": "Sự kiện",
+    "event-data": "Dữ liệu sự kiện",
+    "event-properties": "Dữ liệu sự kiện",
+    "event-name": "Tên sự kiện",
+    "events": "Các sự kiện",
+    "exclude-bounce": "Loại trừ thoát trang",
+    "exists": "Tồn tại",
+    "exit": "URL thoát",
+    "false": "Sai",
+    "fcp": "FCP",
+    "field": "Trường",
+    "fields": "Các trường",
+    "filter": "Lọc",
+    "filter-combined": "Kết hợp lọc",
+    "filter-raw": "Lọc thô",
+    "filters": "Bộ lọc",
+    "filters-enabled": "Bộ lọc đã bật",
+    "property-filter": "Bộ lọc thuộc tính",
+    "activity-by-property": "Hoạt động theo tài sản",
+    "add-note": "Thêm ghi chú",
+    "first-click": "Nhấp đầu tiên",
+    "first-seen": "Lần đầu tiên nhìn thấy",
+    "median-time-to-convert": "Thời gian chuyển đổi trung vị",
+    "completions": "Lượt hoàn thành",
+    "per-visitor": "mỗi khách truy cập",
+    "from-first-step": "Từ bước đầu tiên",
+    "from-previous-step": "Từ bước trước",
+    "funnel": "Phễu",
+    "funnel-description": "Tìm hiểu tỷ lệ chuyển đổi và bỏ qua của người dùng.",
+    "funnels": "Các phễu",
+    "game-console": "Máy chơi game",
+    "goal": "Mục tiêu",
+    "goals": "Các mục tiêu",
+    "good": "Tốt",
+    "goals-description": "Theo dõi các mục tiêu của bạn cho lượt xem trang và sự kiện.",
+    "greater-than": "Lớn hơn",
+    "greater-than-equals": "Lớn hơn hoặc bằng",
+    "grouped": "Đã nhóm",
+    "growth": "Tăng trưởng",
+    "heatmap": "Bản đồ nhiệt",
+    "heatmap-description": "Hình dung nơi khách truy cập nhấp vào và khoảng cách họ cuộn trên trang của bạn.",
+    "heatmaps": "Bản đồ nhiệt",
+    "hostname": "Tên máy chủ",
+    "hour": "Giờ",
+    "includes": "Bao gồm",
+    "insight": "Thông tin chi tiết",
+    "insights": "Thông tin chi tiết",
+    "insights-description": "Tìm hiểu sâu hơn về dữ liệu của bạn bằng cách sử dụng phân đoạn và bộ lọc.",
+    "inp": "INP",
+    "invalid-url": "URL không hợp lệ",
+    "is": "Là",
+    "is-false": "Là sai",
+    "is-not": "Không phải là",
+    "is-not-set": "Chưa được đặt",
+    "is-set": "Đã đặt",
+    "is-true": "Là đúng",
+    "join": "Tham gia",
+    "join-team": "Tham gia nhóm",
+    "journey": "Hành trình",
+    "journey-description": "Hiểu cách người dùng điều hướng qua website của bạn.",
+    "journeys": "Các hành trình",
+    "language": "Ngôn ngữ",
+    "languages": "Các ngôn ngữ",
+    "language-default": "Mặc định theo ngôn ngữ",
+    "laptop": "Máy tính xách tay",
+    "last-click": "Nhấp cuối cùng",
+    "last-days": "{x} ngày gần nhất",
+    "last-hours": "{x} giờ gần nhất",
+    "last-months": "{x} tháng gần nhất",
+    "last-seen": "Lần cuối cùng nhìn thấy",
+    "lcp": "LCP",
+    "leave": "Rời khỏi",
+    "leave-team": "Rời nhóm",
+    "less-than": "Nhỏ hơn",
+    "less-than-equals": "Nhỏ hơn hoặc bằng",
+    "link": "Liên kết",
+    "links": "Các liên kết",
+    "location": "Vị trí",
+    "login": "Đăng nhập",
+    "llm": "LLM",
+    "logout": "Đăng xuất",
+    "manage": "Quản lý",
+    "manager": "Quản lý",
+    "mask-level": "Mức che",
+    "max": "Tối đa",
+    "max-duration": "Thời lượng tối đa",
+    "match": "Khớp",
+    "match-all": "Tất cả",
+    "match-any": "Bất kỳ",
+    "maximize": "Phóng to",
+    "medium": "Phương tiện",
+    "member": "Thành viên",
+    "members": "Các thành viên",
+    "min": "Tối thiểu",
+    "minute": "Phút",
+    "mobile": "Di động",
+    "monitoring": "Giám sát",
+    "model": "Mô hình",
+    "month": "Tháng",
+    "more": "Thêm",
+    "my-account": "Tài khoản của tôi",
+    "my-websites": "Các website của tôi",
+    "name": "Tên",
+    "needs-improvement": "Cần cải thiện",
+    "new-password": "Mật khẩu mới",
+    "none": "Không",
+    "number-of-records": "{x} {x, plural, other {bản ghi}}",
+    "ok": "OK",
+    "online": "Trực tuyến",
+    "open": "Hỗn hợp",
+    "organic-search": "Tìm kiếm tự nhiên",
+    "organic-shopping": "Mua sắm tự nhiên",
+    "organic-social": "Mạng xã hội tự nhiên",
+    "organic-video": "Video tự nhiên",
+    "os": "Hệ điều hành",
+    "other": "Khác",
+    "overview": "Tổng quan",
+    "owner": "Chủ sở hữu",
+    "page": "Trang",
+    "page-of": "Trang {current} trên {total}",
+    "page-views": "Lượt xem trang",
+    "pageTitle": "Tiêu đề trang",
+    "period": "Giai đoạn",
+    "pages": "Các trang",
+    "paid-ads": "Quảng cáo trả phí",
+    "paid-search": "Tìm kiếm trả phí",
+    "paid-shopping": "Mua sắm trả phí",
+    "paid-social": "Mạng xã hội trả phí",
+    "paid-video": "Video trả phí",
+    "password": "Mật khẩu",
+    "path": "Đường dẫn",
+    "paths": "Các đường dẫn",
+    "performance": "Hiệu suất",
+    "pixel": "Pixel",
+    "pixels": "Các pixel",
+    "poor": "Kém",
+    "powered-by": "Được cung cấp bởi {name}",
+    "preferences": "Tùy chọn",
+    "previous": "Trước",
+    "previous-period": "Kỳ trước",
+    "previous-year": "Năm trước",
+    "profile": "Hồ sơ",
+    "profiles": "Hồ sơ",
+    "properties": "Thuộc tính",
+    "property": "Thuộc tính",
+    "queries": "Truy vấn",
+    "query": "Truy vấn",
+    "query-parameters": "Tham số truy vấn",
+    "realtime": "Thời gian thực",
+    "recorded": "Được ghi vào",
+    "referral": "Giới thiệu",
+    "referrer": "Nguồn giới thiệu",
+    "referrers": "Các nguồn giới thiệu",
+    "refresh": "Làm mới",
+    "regenerate": "Tạo lại",
+    "region": "Vùng",
+    "regions": "Các vùng",
+    "remaining": "Còn lại",
+    "remove": "Xóa",
+    "remove-member": "Xóa thành viên",
+    "play": "Phát",
+    "replay": "Phát lại",
+    "replay-id": "Replay ID",
+    "recorder-code": "Mã ghi âm",
+    "replay-enabled": "Phát lại được bật",
+    "replays": "Phát lại",
+    "reports": "Báo cáo",
+    "required": "Yêu cầu",
+    "reset": "Đặt lại",
+    "reset-website": "Đặt lại thống kê website",
+    "retention": "Tỷ lệ giữ chân",
+    "retention-days": "Ngày lưu trữ",
+    "retention-description": "Đo lường mức độ gắn bó của website bằng cách theo dõi tần suất người dùng quay lại.",
+    "revenue": "Doanh thu",
+    "revenue-description": "Xem xét doanh thu của bạn theo thời gian.",
+    "role": "Vai trò",
+    "run-query": "Chạy truy vấn",
+    "save": "Lưu",
+    "save-cohort": "Lưu nhóm thuần tập",
+    "save-replay": "Lưu phát lại",
+    "save-segment": "Lưu phân đoạn",
+    "sample-rate": "Tỷ lệ mẫu",
+    "sample-size": "Kích thước mẫu",
+    "screen": "Màn hình",
+    "screens": "Màn hình",
+    "scroll-down": "Cuộn xuống",
+    "scroll-up": "Cuộn lên",
+    "search": "Tìm kiếm",
+    "segment": "Phân đoạn",
+    "segments": "Phân đoạn",
+    "select": "Chọn",
+    "select-link": "Chọn liên kết",
+    "select-pixel": "Chọn pixel",
+    "select-date": "Chọn ngày",
+    "select-filter": "Chọn bộ lọc",
+    "select-role": "Chọn vai trò",
+    "select-component": "Chọn thành phần",
+    "select-event": "Chọn một sự kiện",
+    "select-website": "Chọn website",
+    "session": "Phiên",
+    "session-data": "Dữ liệu phiên",
+    "sessions": "Các phiên",
+    "settings": "Cài đặt",
+    "share": "Chia sẻ",
+    "share-url": "Chia sẻ URL",
+    "single-day": "Một ngày",
+    "slug": "Slug",
+    "smart-tv": "TV thông minh",
+    "sms": "SMS",
+    "source": "Nguồn",
+    "sources": "Các nguồn",
+    "start-step": "Bước bắt đầu",
+    "steps": "Các bước",
+    "sum": "Tổng",
+    "support": "Hỗ trợ",
+    "switch-account": "Chuyển tài khoản",
+    "switch-to-card-view": "Chuyển sang chế độ xem thẻ",
+    "switch-to-table-view": "Chuyển sang chế độ xem bảng",
+    "table": "Bảng",
+    "tablet": "Máy tính bảng",
+    "tag": "Thẻ",
+    "tags": "Các thẻ",
+    "team": "Nhóm",
+    "team-id": "ID nhóm",
+    "team-manager": "Quản lý nhóm",
+    "team-member": "Thành viên nhóm",
+    "team-name": "Tên nhóm",
+    "team-owner": "Chủ sở hữu nhóm",
+    "team-settings": "Cài đặt nhóm",
+    "team-view-only": "Chỉ xem nhóm",
+    "team-websites": "Các website của nhóm",
+    "teams": "Các nhóm",
+    "term": "Từ khóa",
+    "terms": "Điều khoản",
+    "theme": "Chủ đề",
+    "this-month": "Tháng này",
+    "this-week": "Tuần này",
+    "this-year": "Năm nay",
+    "time-format": "Định dạng thời gian",
+    "timezone": "Múi giờ",
+    "title": "Tiêu đề",
+    "today": "Hôm nay",
+    "toggle-charts": "Bật/tắt biểu đồ",
+    "total": "Tổng",
+    "total-records": "Tổng số bản ghi",
+    "tracking-code": "Mã theo dõi",
+    "traffic": "Lưu lượng truy cập",
+    "transactions": "Giao dịch",
+    "transfer": "Chuyển giao",
+    "transfer-website": "Chuyển giao website",
+    "true": "Đúng",
+    "ttfb": "TTFB",
+    "type": "Loại",
+    "unique": "Duy nhất",
+    "unique-events": "Sự kiện duy nhất",
+    "unique-visitors": "Khách truy cập duy nhất",
+    "aov": "AOV",
+    "arpu": "ARPU",
+    "uniqueCustomers": "Khách hàng duy nhất",
+    "customers": "Khách hàng",
+    "note": "Ghi chú",
+    "notes": "Các ghi chú",
+    "orders": "Đơn đặt hàng",
+    "saved": "Đã lưu",
+    "unknown": "Không rõ",
+    "untitled": "Không có tiêu đề",
+    "upgrade": "Nâng cấp",
+    "update": "Cập nhật",
+    "url": "URL",
+    "user": "Người dùng",
+    "username": "Tên đăng nhập",
+    "users": "Người dùng",
+    "utm": "UTM",
+    "utm-campaign": "UTM Chiến dịch",
+    "utm-content": "UTM Nội dung",
+    "utm-description": "Theo dõi các chiến dịch của bạn thông qua các tham số UTM.",
+    "utm-medium": "UTM Phương tiện",
+    "utm-source": "UTM Nguồn",
+    "utm-term": "UTM Từ khóa",
+    "value": "Giá trị",
+    "version": "Phiên bản",
+    "view": "Xem",
+    "view-details": "Xem chi tiết",
+    "view-only": "Chỉ xem",
+    "views": "Lượt xem",
+    "views-per-visit": "Lượt xem trên mỗi lượt truy cập",
+    "visit-duration": "Thời lượng truy cập",
+    "visitors": "Khách truy cập",
+    "visits": "Lượt truy cập",
+    "wearable": "Thiết bị đeo",
+    "website": "Trang web",
+    "website-id": "ID website",
+    "websites": "Các website",
+    "window": "Cửa sổ",
+    "xr-headset": "Kính XR",
+    "yesterday": "Hôm qua",
+    "security": "Bảo vệ",
+    "two-factor-auth": "Xác thực hai yếu tố",
+    "two-factor-setup-title": "Thiết lập xác thực hai yếu tố",
+    "two-factor-step1": "Bước 1",
+    "two-factor-step2": "Bước 2",
+    "two-factor-scan-qr": "Quét mã QR",
+    "two-factor-cant-scan": "Không thể quét mã QR?",
+    "two-factor-manual-entry": "Hãy nhập bí mật này thay thế:",
+    "two-factor-copy-code": "Sao chép mã",
+    "two-factor-code-copied": "Đã sao chép!",
+    "two-factor-get-code": "Nhận mã xác minh",
+    "two-factor-enter-code": "Nhập mã xác minh",
+    "two-factor-use-backup": "Thay vào đó hãy sử dụng mã dự phòng",
+    "two-factor-backup-code": "Mã dự phòng",
+    "two-factor-save-backup-codes": "Lưu mã dự phòng của bạn",
+    "two-factor-download-codes": "Tải mã xuống",
+    "two-factor-saved-codes": "Tôi đã lưu mã dự phòng của mình",
+    "two-factor-backup-file-title": "Umami - Mã dự phòng xác thực hai yếu tố",
+    "two-factor-success-title": "Đã bật xác thực hai yếu tố",
+    "two-factor-enable": "Bật 2FA",
+    "two-factor-disable": "Tắt 2FA",
+    "two-factor-disable-title": "Vô hiệu hóa xác thực hai yếu tố",
+    "two-factor-status-not-configured": "Chưa được định cấu hình",
+    "two-factor-active": "Đang hoạt động",
+    "two-factor-require-global": "Yêu cầu 2FA đối với tất cả người dùng",
+    "two-factor-require-user": "Yêu cầu 2FA đối với người dùng này",
+    "two-factor-require-team": "Yêu cầu 2FA đối với tất cả thành viên của nhóm này",
+    "two-factor-reset": "Đặt lại 2FA",
+    "two-factor-global-active-tooltip": "Toàn cầu 2FA được bật",
+    "two-factor-verify": "Xác minh",
+    "two-factor-login": "Xác thực hai yếu tố",
+    "api-keys": "Các khóa API",
+    "api-key": "Khóa API",
+    "create-api-key": "Tạo khóa API",
+    "last-used": "Lần dùng gần nhất",
+    "never": "Chưa bao giờ",
+    "copy": "Sao chép",
+    "authorize": "Cấp quyền",
+    "deny": "Từ chối"
+  },
+  "message": {
+    "action-confirmation": "Nhập {confirmation} vào ô bên dưới để xác nhận.",
+    "active-users": "{x} {x, plural, other {người dùng}} đang hoạt động",
+    "bad-request": "Yêu cầu không hợp lệ",
+    "collected-data": "Dữ liệu đã thu thập",
+    "confirm-delete": "Bạn có chắc chắn muốn xóa {target}?",
+    "confirm-leave": "Bạn có chắc chắn muốn rời <b>{target}</b>?",
+    "confirm-remove": "Bạn có chắc chắn muốn xóa <b>{target}</b>?",
+    "confirm-reset": "Bạn có chắc chắn muốn đặt lại thống kê {target}?",
+    "delete-team-warning": "Việc xóa một nhóm cũng sẽ xóa tất cả các website của nhóm.",
+    "delete-website-warning": "Tất cả dữ liệu liên quan cũng sẽ bị xóa.",
+    "error": "Đã xảy ra lỗi.",
+    "empty-dashboard": "Bảng điều khiển của bạn đang trống. Nhấp Thiết kế để thêm thành phần đầu tiên.",
+    "event-log": "<b>{event}</b> trên <a>{url}</a>",
+    "forbidden": "Bị cấm",
+    "go-to-settings": "Chuyển đến cài đặt",
+    "incorrect-username-password": "Sai tên đăng nhập/mật khẩu.",
+    "invalid-domain": "Tên miền không hợp lệ",
+    "invalid-value": "Giá trị không hợp lệ",
+    "max-length": "Độ dài tối đa {n} ký tự",
+    "min-password-length": "Độ dài tối thiểu {n} ký tự",
+    "new-version-available": "Có phiên bản mới của Umami {version}!",
+    "no-data-available": "Không có dữ liệu.",
+    "no-event-data": "Không có dữ liệu sự kiện.",
+    "no-match-password": "Mật khẩu không khớp",
+    "no-results-found": "Không tìm thấy kết quả nào.",
+    "no-team-websites": "Nhóm này không có bất kỳ website nào.",
+    "no-teams": "Bạn chưa tạo nhóm nào.",
+    "no-users": "Không có người dùng nào.",
+    "no-websites-configured": "Bạn chưa cấu hình bất kỳ website nào.",
+    "not-found": "Không tìm thấy",
+    "nothing-selected": "Chưa chọn gì.",
+    "page-not-found": "Không tìm thấy trang.",
+    "password-change-required": "Hãy bảo mật tài khoản của bạn. Vui lòng thay mật khẩu mặc định bằng mật khẩu của riêng bạn.",
+    "reset-website": "Để đặt lại website này, nhập {confirmation} vào ô bên dưới để xác nhận.",
+    "reset-website-warning": "Tất cả số liệu thống kê của website này sẽ bị xóa, nhưng mã theo dõi sẽ vẫn giữ nguyên.",
+    "saved": "Đã lưu thành công.",
+    "select-board-entity-first": "Trước tiên hãy chọn một trang web, pixel hoặc liên kết.",
+    "select-component-preview": "Chọn một thành phần để xem trước",
+    "select-website-first": "Chọn một trang web trước",
+    "sever-error": "Lỗi máy chủ",
+    "share-url": "Thống kê trang web của bạn được công khai tại URL sau:",
+    "team-already-member": "Bạn đã là thành viên của nhóm.",
+    "team-not-found": "Không tìm thấy nhóm.",
+    "team-websites-info": "Bất kỳ ai trong nhóm đều có thể xem các website.",
+    "tracking-code": "Mã theo dõi",
+    "transfer-team-website-to-user": "Chuyển website này sang tài khoản của bạn?",
+    "transfer-user-website-to-team": "Chọn nhóm để chuyển website này đến.",
+    "transfer-website": "Chuyển quyền sở hữu website sang tài khoản của bạn hoặc một nhóm khác.",
+    "triggered-event": "Sự kiện được kích hoạt",
+    "unauthorized": "Chưa được xác thực",
+    "user-deleted": "Người dùng đã bị xóa.",
+    "replay-min-duration-description": "Chỉ hiển thị các lần phát lại có thời lượng bằng hoặc trên mức này.",
+    "viewed-page": "Đã xem trang",
+    "upgrade-required": "Tính năng này yêu cầu đăng ký gói {plan}.",
+    "visitor-log": "Khách từ <b>{country}</b> đang sử dụng <b>{browser}</b> trên <b>{os}</b> <b>{device}</b>",
+    "two-factor-setup-description": "Mỗi lần đăng nhập, ngoài mật khẩu, bạn sẽ sử dụng ứng dụng xác thực để tạo và sử dụng mã một lần.",
+    "two-factor-setup-required-description": "Cần có xác thực hai yếu tố (2FA) để truy cập Umami.",
+    "two-factor-step1-description": "Quét mã QR bên dưới hoặc nhập thủ công khóa bí mật vào ứng dụng xác thực của bạn.",
+    "two-factor-step2-description": "Nhập mã gồm 6 chữ số bạn thấy trong ứng dụng xác thực của mình.",
+    "two-factor-enabled-description": "Tài khoản của bạn hiện được bảo vệ bằng xác thực hai yếu tố. Từ giờ trở đi, bạn sẽ cần nhập mã từ ứng dụng xác thực của mình mỗi lần đăng nhập.",
+    "two-factor-backup-description": "Nếu mất quyền truy cập vào ứng dụng xác thực, bạn có thể sử dụng một trong các mã dự phòng một lần này để đăng nhập. Hãy lưu chúng ở nơi an toàn; chúng sẽ không được hiển thị lại.",
+    "two-factor-backup-codes-once": "Giữ các mã này an toàn. Mỗi mã chỉ có thể được sử dụng một lần.",
+    "two-factor-login-description": "Nhập mã gồm 6 chữ số từ ứng dụng xác thực của bạn.",
+    "two-factor-disable-description": "Để xác nhận, hãy nhập mật khẩu và mã xác minh từ ứng dụng xác thực của bạn.",
+    "two-factor-required-message": "Xác thực hai yếu tố là bắt buộc đối với tài khoản của bạn và không thể tắt được. Hãy liên hệ với quản trị viên của bạn để được trợ giúp.",
+    "two-factor-override-note": "Cài đặt theo người dùng và mỗi nhóm 2FA bị ghi đè trong khi 2FA chung được bật.",
+    "two-factor-admin-global-description": "Yêu cầu tất cả người dùng thiết lập xác thực hai yếu tố khi họ đăng nhập lần sau. Người dùng chưa định cấu hình 2FA sẽ được nhắc làm như vậy trước khi họ có thể truy cập Umami.",
+    "two-factor-require-user-description": "Khi được bật, người dùng này sẽ được nhắc thiết lập 2FA trong lần đăng nhập tiếp theo nếu họ chưa làm vậy.",
+    "two-factor-require-team-description": "Khi được bật, tất cả thành viên của nhóm này sẽ được nhắc thiết lập 2FA trong lần đăng nhập tiếp theo nếu họ chưa làm vậy.",
+    "two-factor-user-description": "Thêm một lớp bảo mật bổ sung cho tài khoản của bạn. Mỗi lần đăng nhập, bạn sẽ cần mật khẩu và mã từ ứng dụng xác thực của mình.",
+    "two-factor-reset-description": "Xóa cấu hình hai yếu tố hiện tại của người dùng này. Nếu chính sách vẫn yêu cầu 2FA thì họ sẽ được yêu cầu quét mã QR mới vào lần đăng nhập tiếp theo.",
+    "two-factor-error-invalid-code": "Mã xác minh không hợp lệ. Vui lòng thử lại.",
+    "two-factor-error-missing-token": "Mã thông báo xác thực bị thiếu.",
+    "two-factor-error-invalid-partial-token": "Mã thông báo xác thực không hợp lệ hoặc đã hết hạn.",
+    "two-factor-error-invalid-backup-code": "Mã dự phòng không hợp lệ.",
+    "two-factor-error-code-used": "Mã này đã được sử dụng. Đợi mã tiếp theo.",
+    "two-factor-error-too-many-attempts": "Quá nhiều lần thất bại. Tài khoản của bạn đang bị khóa tạm thời.",
+    "two-factor-error-disable-not-allowed": "Xác thực hai yếu tố là bắt buộc và không thể tắt được.",
+    "two-factor-error-incorrect-password": "Mật khẩu không chính xác.",
+    "two-factor-error-already-enabled": "Xác thực hai yếu tố đã được kích hoạt.",
+    "two-factor-error-not-enabled": "Xác thực hai yếu tố không được kích hoạt.",
+    "two-factor-error-no-pending-setup": "Không tìm thấy thiết lập xác thực hai yếu tố đang chờ xử lý.",
+    "two-factor-locked-message": "Quá nhiều lần thất bại. Hãy thử lại tại {time}.",
+    "two-factor-active-description": "Tài khoản của bạn được bảo vệ bằng xác thực hai yếu tố. Mỗi lần đăng nhập yêu cầu một mã từ ứng dụng xác thực của bạn.",
+    "api-key-created": "Hãy sao chép khóa API của bạn ngay bây giờ. Bạn sẽ không thể xem lại khóa này.",
+    "no-api-keys": "Bạn chưa tạo khóa API nào.",
+    "two-factor-error-not-configured": "Xác thực hai yếu tố không khả dụng vì máy chủ thiếu TWO_FACTOR_ENCRYPTION_KEY hợp lệ. Hãy liên hệ quản trị viên để được hỗ trợ."
+  },
+  "errorTracking": {
+    "title": "Lỗi",
+    "issue": "Sự cố",
+    "issues": "Các sự cố",
+    "status": "Trạng thái",
+    "allStatuses": "Tất cả trạng thái",
+    "unresolved": "Chưa giải quyết",
+    "resolved": "Đã giải quyết",
+    "ignored": "Đã bỏ qua",
+    "occurrences": "Số lần xảy ra",
+    "visits": "Lượt truy cập bị ảnh hưởng",
+    "firstSeen": "Xuất hiện lần đầu",
+    "lastSeen": "Xuất hiện lần cuối",
+    "search": "Tìm kiếm lỗi",
+    "release": "Phiên bản phát hành",
+    "environment": "Môi trường",
+    "browser": "Trình duyệt",
+    "urlPath": "Đường dẫn trang",
+    "all": "Tất cả",
+    "previous": "Trước",
+    "next": "Tiếp",
+    "pageCount": "Trang {page} / {pages}",
+    "trend": "Số lần xảy ra lỗi hằng ngày",
+    "trendNote": "Tổng số hằng ngày tính theo giờ UTC. Số liệu phản ánh khoảng thời gian và bộ lọc đã chọn.",
+    "setup": "Thiết lập và cài đặt",
+    "enabled": "Đã bật",
+    "disabled": "Đã tắt",
+    "enable": "Bật theo dõi lỗi",
+    "retention": "Thời gian lưu giữ (ngày)",
+    "save": "Lưu",
+    "saved": "Đã lưu cài đặt.",
+    "setupDescription": "Bật thu thập, sau đó thêm các thuộc tính này vào mã theo dõi Umami hiện có của bạn. Tải lại trang web sau khi thay đổi thiết lập.",
+    "manualDescription": "Các lỗi không được bắt và các promise bị từ chối không được xử lý sẽ được ghi nhận tự động. Để báo cáo một ngoại lệ đã được bắt:",
+    "privacy": "URL không bao gồm chuỗi truy vấn và phân đoạn (fragment). Email và thông tin xác thực phổ biến sẽ được ẩn đi. Hãy dùng hook before-send để xóa dữ liệu nhạy cảm riêng của ứng dụng.",
+    "empty": "Không tìm thấy lỗi nào",
+    "emptyDescription": "Hãy kiểm tra thiết lập thu thập, hoặc thử khoảng thời gian và bộ lọc khác.",
+    "action-unresolved": "Mở lại",
+    "action-resolved": "Giải quyết",
+    "action-ignored": "Bỏ qua",
+    "time": "Thời gian",
+    "details": "Chi tiết lần xảy ra",
+    "viewSession": "Xem phiên",
+    "viewReplay": "Xem phát lại",
+    "noReplay": "Không có bản ghi nào cho lần xảy ra này.",
+    "os": "Hệ điều hành",
+    "device": "Thiết bị",
+    "capture": "Cách ghi nhận",
+    "handled": "Đã xử lý",
+    "unhandled": "Chưa xử lý",
+    "noStack": "Không có stack trace.",
+    "rawStack": "Stack trace gốc của trình duyệt. Chưa hỗ trợ xử lý source map.",
+    "tags": "Các thẻ"
+  },
+  "searchConsole": {
+    "description": "Xem những lượt tìm kiếm trên Google nào đưa khách truy cập đến trang web của bạn.",
+    "clicks": "Lượt nhấp",
+    "impressions": "Lượt hiển thị",
+    "ctr": "CTR",
+    "position": "Vị trí",
+    "averagePosition": "Vị trí trung bình",
+    "searches": "Tìm kiếm",
+    "queries": "Cụm từ tìm kiếm",
+    "query": "Cụm từ tìm kiếm",
+    "pages": "Trang",
+    "page": "Trang",
+    "countries": "Quốc gia",
+    "country": "Quốc gia",
+    "devices": "Thiết bị",
+    "device": "Thiết bị",
+    "notConnected": "Kết nối Google Search Console",
+    "notConnectedDescription": "Kết nối một thuộc tính Search Console với trang web này để xem hiệu suất tìm kiếm tại đây.",
+    "propertyNotSet": "Chọn thuộc tính Search Console",
+    "propertyNotSetDescription": "Kết nối Google Search Console của bạn chưa chọn thuộc tính cho trang web này.",
+    "reconnect": "Kết nối lại Google Search Console",
+    "reconnectDescription": "Google đã từ chối kết nối. Hãy kết nối lại để tiếp tục đọc dữ liệu tìm kiếm.",
+    "manageIntegrations": "Quản lý tích hợp"
+  },
+  "ads": {
+    "ads": "Quảng cáo",
+    "description": "Xem hiệu quả và chi phí của các chiến dịch quảng cáo.",
+    "cost": "Chi phí",
+    "clicks": "Lượt nhấp",
+    "impressions": "Lượt hiển thị",
+    "ctr": "CTR",
+    "cpc": "CPC tr.bình",
+    "conversions": "Lượt chuyển đổi",
+    "conversionValue": "Giá trị chuyển đổi",
+    "conversionAction": "Hành động chuyển đổi",
+    "allConversions": "Tất cả lượt chuyển đổi",
+    "allConversionsValue": "Giá trị tất cả lượt chuyển đổi",
+    "conversionsTooltip": "Lượt chuyển đổi được tính vào ngày nhấp vào quảng cáo, vì vậy số liệu của những ngày gần đây vẫn có thể tăng.",
+    "costPerConversion": "Chi phí/lượt chuyển đổi",
+    "conversionRate": "Tỷ lệ chuyển đổi",
+    "roas": "ROAS",
+    "roasTooltip": "Giá trị chuyển đổi chia cho chi phí.",
+    "campaigns": "Các chiến dịch",
+    "campaign": "Chiến dịch",
+    "adGroups": "Nhóm quảng cáo",
+    "adGroup": "Nhóm quảng cáo",
+    "keywords": "Từ khóa",
+    "keyword": "Từ khóa",
+    "searchTerms": "Cụm từ tìm kiếm",
+    "searchTerm": "Cụm từ tìm kiếm",
+    "landingPages": "Trang đích",
+    "landingPage": "Trang đích",
+    "devices": "Các thiết bị",
+    "device": "Thiết bị",
+    "deviceMobile": "Điện thoại di động",
+    "deviceDesktop": "Máy tính",
+    "deviceTablet": "Máy tính bảng",
+    "deviceTv": "Màn hình TV",
+    "networks": "Mạng",
+    "network": "Mạng",
+    "networkSearch": "Google Tìm kiếm",
+    "networkSearchPartners": "Đối tác tìm kiếm",
+    "networkDisplay": "Mạng Hiển thị",
+    "networkYouTube": "YouTube",
+    "networkMixed": "Nhiều mạng",
+    "matchExact": "Đối sánh chính xác",
+    "matchPhrase": "Đối sánh cụm từ",
+    "matchBroad": "Đối sánh rộng",
+    "statusPaused": "Đã tạm dừng",
+    "statusRemoved": "Đã xóa",
+    "viewAdGroups": "Xem nhóm quảng cáo",
+    "viewKeywords": "Xem từ khóa",
+    "clearFilter": "Xóa bộ lọc",
+    "adAccount": "Tài khoản quảng cáo",
+    "notConnected": "Kết nối tài khoản quảng cáo",
+    "notConnectedDescription": "Kết nối tài khoản quảng cáo với trang web này để xem hiệu quả chiến dịch, chi tiêu và lượt chuyển đổi tại đây.",
+    "accountNotSet": "Chọn tài khoản Google Ads",
+    "accountNotSetDescription": "Kết nối Google Ads của bạn cần chọn một tài khoản khách hàng cho trang web này.",
+    "reconnect": "Kết nối lại Google Ads",
+    "reconnectDescription": "Google đã từ chối kết nối. Hãy kết nối lại để tiếp tục đọc dữ liệu quảng cáo.",
+    "accountAccess": "Không có tài khoản Google Ads",
+    "accountAccessDescription": "Tài khoản Google đã kết nối không thể đọc tài khoản Google Ads được chọn cho trang web này.",
+    "rangeTooLong": "Chọn phạm vi ngày ngắn hơn",
+    "rangeTooLongDescription": "Báo cáo Google Ads chỉ bao gồm tối đa hai năm mỗi lần.",
+    "manageIntegrations": "Quản lý tích hợp"
+  }
 }

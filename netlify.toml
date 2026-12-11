@@ -3,3 +3,11 @@ included_files = ["node_modules/.geo/**"]
 
 [[plugins]]
 package = "@netlify/plugin-nextjs"
+
+# Deploy previews and branch deploys share production env vars (DATABASE_URL),
+# so never let them run prisma migrate deploy against the live database.
+[context.deploy-preview.environment]
+  SKIP_DB_MIGRATION = "1"
+
+[context.branch-deploy.environment]
+  SKIP_DB_MIGRATION = "1"
